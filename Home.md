@@ -26,6 +26,6 @@ To solve that issue, [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkst
 3. __Visualize the Graph__\
 Responsible of Drawing the graph in the, using [matplotlib](https://matplotlib.org/index.html) to do that.\
 
-## __Comparative results__\
+## __Comparative results__
 In this part i compared the results of my implementation of the algorithms against [NetworkX](https://networkx.org/) library and my implementation of the algorithms in Java(to view implementation view [here](https://github.com/AmitSheer/Pokemon_game))\
 The comparison was made using runtimes and accuracy of results(please refer to [this link](https://github.com/AmitSheer/DWGraphWithAlgo/tree/master/Graphs_no_pos) to view the graphs used)
