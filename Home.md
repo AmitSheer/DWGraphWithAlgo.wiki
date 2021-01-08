@@ -10,5 +10,5 @@ This class and function represent give the user an interface to work with create
 It contains two main classes:
 * __[[DiGraph]]__\
 Represents a Directed-Weighted Graph
-* __[[NodeData]]\
+* __[[NodeData]]__\
 Represents a node in the graph
