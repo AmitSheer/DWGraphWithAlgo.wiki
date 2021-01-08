@@ -21,8 +21,7 @@ After it found the SCC's that can be reached from node it will go over them and 
 * __connected_components(self) -> List[list]__\
 Finds and returns the strongly connected components, SCC, in a given graph. Similarly to connected_component method it uses [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm) to find all of the SCC, and returns them to the user.
 * __plot_graph(self) -> None__\
-Uses the [[Plotter]] module to draw the graph, in an aesthetic way. If  graph doesn't have position to any of the nodes in the graph it will use [Force-Directed graph drawing](https://en.wikipedia.org/wiki/Force-directed_graph_drawing) method - [[Fruchterman-Reingold]]\
-(http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=19A8857540E8C9C26397650BBACD5311?doi=10.1.1.13.8444&rep=rep1&type=pdf). It uses forces of attraction and repulsion between nodes, to calculate the pos of a node in regard to those forces.
+Uses the [[Plotter]] module to draw the graph, in an aesthetic way. If  graph doesn't have position to any of the nodes in the graph it will use [Force-Directed graph drawing](https://en.wikipedia.org/wiki/Force-directed_graph_drawing) method - [[Fruchterman-Reingold]]. It uses forces of attraction and repulsion between nodes, to calculate the pos of a node in regard to those forces.
 
 
 
