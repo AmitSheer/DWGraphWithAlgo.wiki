@@ -14,7 +14,7 @@ The implementation used is the one with a priority queue where the shortest path
 * __connected_component(self, id1: int) -> list__
 Finds and returns the strongly connected component of a specific node , in a given graph.
 In order to achieve that it uses [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)\
-![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/26150015/104006689-7fc9f280-51af-11eb-8ed0-85d8c7c79bde.gif)
+![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/26150015/104006689-7fc9f280-51af-11eb-8ed0-85d8c7c79bde.gif)\
 To solve recursion problems in bigger graphs the DFS algorithm used to travel in the was flattened, to work as as a loop instead of recursion.
 In the File [Tarjan](https://github.com/AmitSheer/DWGraphWithAlgo/blob/master/src/algorithms/Trajan.py) you can view other algorithms implemented but not used due to longer runtimes.\
 After it found the SCC's that can be reached from node it will go over them and extract the one containing the given node.
