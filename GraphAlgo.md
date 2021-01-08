@@ -18,7 +18,10 @@ In order to achieve that it uses [Tarjan's strongly connected components algorit
 To solve recursion problems in bigger graphs the DFS algorithm used to travel in the was flattened, to work as as a loop instead of recursion.
 In the File [Tarjan](https://github.com/AmitSheer/DWGraphWithAlgo/blob/master/src/algorithms/Trajan.py) you can view other algorithms implemented but not used due to longer runtimes.\
 After it found the SCC's that can be reached from node it will go over them and extract the one containing the given node.
- 
+* __connected_components(self) -> List[list]__
+Finds and returns the strongly connected components, SCC, in a given graph. Similarly to connected_component method it uses [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm) to find all of the SCC, and returns them to the user.
+* __plot_graph(self) -> None__
+Uses the [[Plotter]] module to draw the graph, in an aesthetic way. If  graph doesn't have position to any of the nodes in the graph it will use [Force-Directed graph drawing](https://en.wikipedia.org/wiki/Force-directed_graph_drawing) method - [Fruchterman-Reingold](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=19A8857540E8C9C26397650BBACD5311?doi=10.1.1.13.8444&rep=rep1&type=pdf)
 
 
 
