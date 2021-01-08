@@ -19,6 +19,7 @@ This section is dedicated to the GraphAlgo class. Its is used in order to run fo
 Finds and returns the strongly connected component of a specific node and all strongly connected components, respectively, in a given graph.
 In order to achieve that it uses [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)
 ![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/26150015/104006689-7fc9f280-51af-11eb-8ed0-85d8c7c79bde.gif)
-3. shortest_path
+3. shortest_path\
+
 [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 ![Dijkstra_Animation](https://user-images.githubusercontent.com/26150015/104007154-2d3d0600-51b0-11eb-8810-f781918ff473.gif)
