@@ -14,7 +14,7 @@ Represents a Directed-Weighted Graph
 Represents a node in the graph
 
 ## __Algorithms and Visuals__
-This section is dedicated to the GraphAlgo class. Its is used in order to run four main methods.
+This section is dedicated to the [[GraphAlgo]] class. Its is used in order to run four main methods.
 1. __connected_component__ and connected_conmponents\
 Finds and returns the strongly connected component of a specific node and all strongly connected components, respectively, in a given graph.
 In order to achieve that it uses [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)\
