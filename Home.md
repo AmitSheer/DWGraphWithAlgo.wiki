@@ -17,7 +17,7 @@ Represents a node in the graph
 This section is dedicated to the GraphAlgo class. Its is used in order to run four main methods.
 1. __connected_component__\
 Finds and returns the strongly connected component of a specific node, in a given graph.
-In order to achieve that it uses ![Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
+In order to achieve that it uses [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 2. connected_components
 3. shortest_path
 ![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/26150015/104006689-7fc9f280-51af-11eb-8ed0-85d8c7c79bde.gif)
