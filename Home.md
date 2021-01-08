@@ -1,7 +1,7 @@
 Welcome to the DWGraphWithAlgo wiki!
 
 This Project has three parts:
- 1. Directed-Weighted Graph
+ 1. [Directed-Weighted Graph](https://en.wikipedia.org/wiki/Directed_graph)
  2. Algorithms and Visuals
  3. Comparative results
 
