@@ -24,4 +24,7 @@ Finds the shortest path from source node to the dest node, while taking into acc
 To solve that issue, [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) was implemented\
 ![Dijkstra_Animation](https://user-images.githubusercontent.com/26150015/104007154-2d3d0600-51b0-11eb-8810-f781918ff473.gif)\
 3. __Visualize the Graph__\
-Responsible of Drawing the graph in the, using [matplotlib](https://matplotlib.org/index.html) to do that.
+Responsible of Drawing the graph in the, using [matplotlib](https://matplotlib.org/index.html) to do that.\
+
+## __Comparative results__\
+In this part i compared the results of my implementation of the algorithms against [NetworkX](https://networkx.org/) library and my implementation of the algorithms in Java.(to view implementation view [here](https://github.com/AmitSheer/Pokemon_game))
